@@ -4,7 +4,7 @@ This is actually about how Java determines mime types of files.
 
 # Details
 
-As explained in [http://java.sun.com/j2ee/sdk_1.3/techdocs/api/javax/activation/MimetypesFileTypeMap.html here], mime types in java are determined in such a manner:
+As explained in [here](http://java.sun.com/j2ee/sdk_1.3/techdocs/api/javax/activation/MimetypesFileTypeMap.html), mime types in java are determined in such a manner:
 
 1. The file .mime.types in the user's home directory.
 1. The file <java.home>/lib/mime.types.
